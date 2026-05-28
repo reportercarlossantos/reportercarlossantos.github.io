@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Trabalhos e Reportagens de Carlos Santos.">
+    <meta name="author" content="Carlos Santos">
+    <title>Carlos Santos | Trabalhos</title>
+    <!-- font icons -->
+    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
+    <!-- Bootstrap + Steller main styles -->
+    <link rel="stylesheet" href="assets/css/steller.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Estilos personalizados baseados na imagem image_da028a.jpg -->
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        /* Menu superior fixo com tom vinho de fundo ao rolar */
+        .navbar.affix {
+            background-color: #4A1525 !important;
+        }
+        .navbar.affix .nav-link {
+            color: #fff !important;
+        }
+        .navbar.affix .nav-link:hover {
+            color: #d4a3b1 !important;
+        }
+
+        /* Card jornalístico */
+        .news-card {
+            background: #ffffff;
+            border: 1px solid #e3e6f0;
+            border-radius: 0px; /* Cantos retos como no modelo impresso/jornalístico */
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 30px;
+            display: block;
+            text-decoration: none !important;
+            color: inherit !important;
+            height: 100%;
+        }
+
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(74, 21, 37, 0.15);
+        }
+
+        /* Wrapper da imagem para manter proporção de TV (16:9) */
+        .news-thumb-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* Proporção 16:9 */
+            background-color: #000;
+            overflow: hidden;
+        }
+
+        .news-thumb-wrapper img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .news-card:hover .news-thumb-wrapper img {
+            transform: scale(1.03);
+        }
+
+        /* Ícone de play discreto que aparece no hover da imagem */
+        .play-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(74, 21, 37, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 2;
+        }
+
+        .news-card:hover .play-overlay {
+            opacity: 1;
+        }
+
+        .play-overlay i {
+            color: #fff;
+            background: #4A1525;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        /* Conteúdo do texto do card */
+        .news-content {
+            padding: 20px;
+        }
+
+        .news-meta {
+            font-size: 0.8rem;
+            color: #9e9e9e;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+
+        .news-title {
+            font-family: 'Georgia', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            line-height: 1.3;
+            color: #111111;
+            margin-bottom: 12px;
+            transition: color 0.2s ease;
+        }
+
+        .news-card:hover .news-title {
+            color: #4A1525; /* Transiciona para a cor vinho no hover */
+        }
+
+        .news-excerpt {
+            font-size: 0.9rem;
+            color: #666666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="40">
+
+    <!-- Page navigation (Apenas links de retorno à Home) -->
+  <!-- Page navigation (MENU CORRIGIDO COM PARÂMETROS) -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top affix" data-spy="affix" data-offset-top="0">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="assets/imgs/mic.svg.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Procure por este bloco dentro de trabalhos.html e mude os links href: -->
+<ul class="navbar-nav ml-auto align-items-center">
+    <li class="nav-item">
+        <a class="nav-link" href="index.html?scroll=home">Home</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="index.html?scroll=portfolio">Trabalhos</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="galeria.html">Galeria</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="index.html?scroll=contact">Contato</a>
+    </li>
+    <li class="nav-item">
+        <a class="btn btn-primary rounded ml-4" href="https://wa.me/5581989123898?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20seu%20trabalho." target="_blank" rel="noopener noreferrer">Fale Comigo!</a>
+    </li>
+</ul>
+            </div>
+        </div>          
+    </nav>
+
+    <!-- Espaçador para o conteúdo começar abaixo da barra fixa -->
+    <div style="height: 110px;"></div>
+
+    <!-- Seção de Reportagens -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="subtitle" style="color: #4A1525;">Portfólio</h6>
+                <h6 class="section-title mb-4">Exemplos de Matérias em Vídeo e Texto</h6>
+                <p class="text-muted">Material recentemente produzido e editado por Carlos Santos</p>
+            </div>
+
+            <div class="row">
+
+                    <!-- CARD 9: Asfalto -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="http://youtube.com/watch?v=otqq19riWI4" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa10.png" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Ordem de Serviço de pavimentação asfáltica</h3>
+                            <p class="news-excerpt">Prefeitura do Carpina-PE, assina Ordem de Seriço para pavimentação asfáltica em Loteamento</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- CARD 1: Ataque por Cachorros -->
+                <div class="col-md-4 col-sm-6">
+                    <!-- Link do vídeo configurado para abrir em nova aba (target="_blank") -->
+                    <a href="https://www.youtube.com/watch?v=Gn3WH4UHALo" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/download.png" alt="Reportagem Ataque de Cachorros">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">Giro Mata Norte • 18 de Maio de 2026</div>
+                            <h3 class="news-title">Homem fica ferido após ser atacado por cachorros, enquanto caminhava, em Carpina</h3>
+                            <p class="news-excerpt">Fato ocorreu durante a madrugada; Após ser socorrido, homem foi transferido para o Recife.</p>
+                        
+                        </div>
+                    </a>
+                </div>
+
+                <!-- CARD 2: Caminhada Maio Amarelo -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=0GlCLdFE39w" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa.png" alt="Caminhada em Carpina">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">Giro Mata Norte • 18 de Maio de 2026</div>
+                            <h3 class="news-title">Caminhada em alusão ao Maio Amarelo e Maio laranja foi realizada em Carpina</h3>
+                            <p class="news-excerpt">Evento faz parte das atividades alusivas de Conscientização à segurança no trânsito e Combate ao Abuso e Exploração Sexual Infantil.</p>
+                        
+                        </div>
+                    </a>
+                </div>
+
+                <!-- CARD 3: Centro de Referência da Mulher -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=hzfWz4EnZ_Q&t=1s" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 2.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Centro de Referência da Mulher foi inaugurado em Carpina</h3>
+                            <p class="news-excerpt">Matéria sobre a inauguração do Centro de Referência da Mulher, na cidade de Carpina-PE, que leva o nome de Siméia Nunes, mulher assassinada em 2023, na cidade.</p>
+                        </div>
+                    </a>
+                </div>
+<!-- CARD 4: Escolas confeccionam tapetes  -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=CM9UJcUJduc" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 4.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Escolas confeccionam tapetes e homenageiam mulheres, em exposição realizada no centro de Carpina</h3>
+                            <p class="news-excerpt">Evento homenageou mulheres da cidade e de todo o mundo por suas histórias de superação.</p>
+                        </div>
+                    </a>
+                </div>
+            
+
+<!-- CARD 5: Outubro Rosa -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=twJyzyWnexU" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 5.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Exposição em alusão ao Outubro Rosa.</h3>
+                            <p class="news-excerpt">Evento realizado pelos alunos da Escola Estadual JCP, em Carpina-PE, sobre o Outubro Rosa.</p>
+                        </div>
+                    </a>
+                </div>
+
+<!-- CARD 6: Saude em Folia -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://giro.matanorte.com/regioes/zona-da-mata/carpina/bloco-saude-em-folia-desfilou-levando-alegria-e-deu-o-recado-para-um-carnaval-saudavel-para-os-folioes-de-carpina/" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 6.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Bloco “Saúde em Folia” desfilou levando alegria e deu o recado para um carnaval saudável para os foliões de Carpina</h3>
+                            <p class="news-excerpt">Evento realizado pela Secretaria de Saúde promoveu aquecimento, musicalidade e o recado para cuidar da saúde.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- CARD 7: Operação da Polícia Federal-->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=vtx0rJOaX6o" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 7.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Operação da Polícia Federal</h3>
+                            <p class="news-excerpt">A Polícia Federal, em Pernambuco, deflagrou operação contra abuso sexual infantil em Recife e Timbaúba.</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- CARD 8: Novos Santos -->
+                <div class="col-md-4 col-sm-6">
+                    <a href="https://www.youtube.com/watch?v=kPpuxkwh0qg" target="_blank" rel="noopener noreferrer" class="news-card">
+                        <div class="news-thumb-wrapper">
+                            <!-- Substitua pelo caminho da sua foto salva -->
+                            <img src="assets/imgs/capa 8.jpg" alt="Inauguração Centro da Mulher">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">14 de Maio de 2026</div>
+                            <h3 class="news-title">Igreja Católica Oficializou dois novos Santos!</h3>
+                            <p class="news-excerpt">A Igreja Católica oficializou os jovens Carlo Acutis e Pier Giorgio Frassati como novos Santos.</p>
+                        </div>
+                    </a>
+                </div>
+
+                            
+        </div>
+    </section>
+
+    <!-- Rodapé Simples -->
+    <footer class="py-4 border-top bg-white">
+        <div class="container text-center">
+            <p class="mb-0 text-muted small">&copy; 2026 Carlos Santos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Core Scripts -->
+    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
+    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+    <script src="assets/js/steller.js"></script>
+
+</body>
+</html>

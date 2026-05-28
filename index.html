@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Site de Portfólio do Carlos Santos.">
+    <meta name="author" content="Carlos Santos">
+    <title>Carlos Santos | Portfólio</title>
+    
+    <!-- Font icons -->
+    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Bootstrap + Steller main styles -->
+    <link rel="stylesheet" href="assets/css/steller.css">
+
+    <!-- Estilos personalizados -->
+    <style>
+        .portfolio-grid {
+            display: flex;
+            gap: 20px;
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        .portfolio-item-col {
+            flex: 1;
+            position: relative;
+            height: 450px;
+            border-radius: 4px;
+            overflow: hidden;
+            text-decoration: none !important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .portfolio-item-col .bg-img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+
+        /* Efeito Vinho no Portfólio */
+        .portfolio-item-col .overlay-green {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(74, 21, 37, 0.8);
+            transition: background-color 0.3s ease;
+            z-index: 1;
+        }
+
+        .portfolio-item-col h2 {
+            color: #ffffff !important;
+            font-family: 'Georgia', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+            margin: 0;
+        }
+
+        /* Efeitos Hover */
+        .portfolio-item-col:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(74, 21, 37, 0.3);
+        }
+
+        .portfolio-item-col:hover .bg-img {
+            transform: scale(1.05);
+        }
+
+        .portfolio-item-col:hover .overlay-green {
+            background-color: rgba(74, 21, 37, 0.65);
+        } 
+
+        @media (max-width: 768px) {
+            .portfolio-grid {
+                flex-direction: column;
+            }
+            .portfolio-item-col {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
+
+    <!-- Menu de Navegação -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" data-spy="affix" data-offset-top="0">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><img src="assets/imgs/mic.svg.png" alt="Logo"></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ml-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Trabalhos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contato</a></li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary rounded ml-4" href="https://wa.me/5581989123898?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20seu%20trabalho." target="_blank" rel="noopener noreferrer">Fale Comigo!</a>
+                    </li>
+                </ul>
+            </div>
+        </div>          
+    </nav>
+
+    <!-- Cabeçalho (Header) -->
+    <header class="header">
+        <div class="container">
+            <div class="infos">
+                <h6 class="subtitle">Olá, eu sou</h6>
+                <h1 class="title" style="font-size: 3rem; font-weight: bold; margin: 10px 0;">Carlos Santos</h1>
+                <p>Jornalista</p>
+
+                <div class="buttons pt-3">
+                    <button class="btn btn-primary rounded">Me Contrate!</button>
+                    <button class="btn btn-dark rounded">DOWNLOAD CV</button>
+                </div>      
+
+                <div class="socials mt-4">
+                    <a class="social-item" href="https://instagram.com/carlos.santos.01" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a class="social-item" href="https://wa.me/5581989123898" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a class="social-item" href="mailto:reportercarlossantos@outlook.com" aria-label="E-mail">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a class="social-item" href="tel:+5581989123898" aria-label="Telefone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>              
+            <div class="img-holder">
+                <img src="assets/imgs/gemini foto.png" alt="Carlos Santos">
+            </div>      
+        </div>  
+
+        <!-- Widget de Estatísticas -->
+        <div class="widget">
+            <div class="widget-item">
+                <h2>14</h2>
+                <p>Anos de Profissão</p>
+            </div>
+            <div class="widget-item">
+                <h2>2017</h2>
+                <p>Ano de Conclusão da Graduação</p>
+            </div>
+            <div class="widget-item">
+                <h2>31</h2>
+                <p>Anos de Idade</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Seção Sobre (About) -->
+    <section id="about" class="section mt-3">
+        <div class="container mt-5">
+            <div class="row text-center text-md-left">
+                <div class="col-md-3">
+                    <img src="assets/imgs/WhatsApp Image 2026-05-27 at 14.27.02.jpeg" alt="Carlos Santos" class="img-thumbnail mb-4">
+                </div>
+                <div class="pl-md-4 col-md-9">
+                    <h6 class="title">Carlos Santos</h6>
+                    <p class="subtitle">Jornalista</p>
+                    <p>Jornalista com 14 anos de atuação e formação acadêmica concluída em 2017. Possuo experiências no rádio, webtv, blogs e mídias sociais ao longo destes anos. A profissão é uma paixão e espero sempre contribuir com a prestação de serviços e a informação com credibilidade.</p>
+                    <p>Além de jornalista, sou católico and tenho alguns hobbies, como a música. Toco bateria também há 14 anos, de forma amadora, servindo na igreja.</p>
+                    <p>Astronomia também é um hobby. Amo ver séries e filmes sobre o assunto, transmissões de lançamentos de foguetes, notícias relacionadas, além de admirar o céu.</p>
+                    <p>Aproveite para baixar meu currículo atualizado:</p>
+                    <a href="assets/Currículo Carlos Santos.pdf" download="Meu_Curriculo.pdf" class="btn btn-primary rounded mt-3">DOWNLOAD CV</a>                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Portfólio Atualizada -->
+    <section id="portfolio" class="section">
+        <div class="container text-center">
+            <h6 class="subtitle">Navegação</h6>
+            <h6 class="section-title mb-4">Conheça meu Trabalho</h6>
+            <p class="mb-5 pb-4">Selecione uma das opções abaixo para navegar pelo portfólio.</p>
+
+            <div class="portfolio-grid">
+                <!-- Bloco 1: Trabalhos -->
+                <a href="trabalhos.html" class="portfolio-item-col">
+                    <div class="bg-img" style="background-image: url('assets/imgs/download.png');"></div>
+                    <div class="overlay-green"></div>
+                    <h2>Trabalhos</h2>
+                </a>
+
+                <!-- Bloco 2: Galeria (Nova Página) -->
+                <a href="galeria.html" class="portfolio-item-col">
+                    <div class="bg-img" style="background-image: url('assets/imgs/foto\ 12.jpeg');"></div>
+                    <div class="overlay-green"></div>
+                    <h2>Galeria</h2>
+                </a>
+
+                <!-- Bloco 3: Contato -->
+                <a href="#contact" class="portfolio-item-col">
+                    <div class="bg-img" style="background-image: url('assets/imgs/download1.jpg');"></div>
+                    <div class="overlay-green"></div>
+                    <h2>Contato</h2>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé & Formulário de Contato -->
+    <footer class="text-light pt-5 pb-4" id="contact" style="background-color: #4A1525 !important;">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-md-7 mb-4">
+                    <h5 class="text-white mb-3" style="font-family: 'Georgia', serif; font-size: 1.5rem;">Entre em Contato</h5>
+                    <p class="text-white-50 small">Preencha os campos abaixo para me enviar uma mensagem diretamente no e-mail.</p>
+                    
+                    <form action="https://formspree.io/f/xeednave" method="POST">
+                        <div class="form-row">
+                            <div class="form-group col-sm-6">
+                                <input type="text" name="name" class="form-control bg-transparent text-white border-light" placeholder="Seu Nome" required style="border-radius: 4px; border-color: rgba(255,255,255,0.3) !important;">
+                            </div>
+                            <div class="form-group col-sm-6">
+                                <input type="email" name="email" class="form-control bg-transparent text-white border-light" placeholder="Seu E-mail" required style="border-radius: 4px; border-color: rgba(255,255,255,0.3) !important;">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" rows="3" class="form-control bg-transparent text-white border-light" placeholder="Sua Mensagem..." required style="border-radius: 4px; border-color: rgba(255,255,255,0.3) !important;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" style="background-color: #721c24; border-color: #721c24; font-weight: bold; letter-spacing: 1px;">
+                            <i class="fas fa-paper-plane mr-2"></i> ENVIAR E-MAIL
+                        </button>
+                    </form>
+                </div>
+
+                <div class="col-md-4 offset-md-1 mb-4 text-center text-md-left d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="text-white mb-3" style="font-family: 'Georgia', serif; font-size: 1.5rem;">Carlos Santos</h5>
+                        <p class="text-white-50 small mb-1"><i class="fas fa-envelope mr-2"></i> reportercarlossantos@outlook.com</p>
+                        <p class="text-white-50 small"><i class="fas fa-phone mr-2"></i> (81) 98912-3898</p>
+                    </div>
+
+                    <div class="mt-4 mt-md-0">
+                        <h6 class="text-white small uppercase mb-3" style="letter-spacing: 1px;">Conecte-se Comigo:</h6>
+                        <div class="d-flex justify-content-center justify-content-md-start" style="gap: 15px;">
+                            <a href="https://instagram.com/carlos.santos.01" target="_blank" rel="noopener noreferrer" class="d-flex align-items-center justify-content-center text-white" style="width: 45px; height: 45px; background-color: #e1306c; border-radius: 50%; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                <i class="fab fa-instagram fa-lg"></i>
+                            </a>
+                            <a href="https://wa.me/5581989123898?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20seu%20trabalho." target="_blank" rel="noopener noreferrer" class="d-flex align-items-center justify-content-center text-white" style="width: 45px; height: 45px; background-color: #25d366; border-radius: 50%; transition: transform 0.3s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                                <i class="fab fa-whatsapp fa-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr style="border-color: rgba(255,255,255,0.1) !important;" class="mt-4">
+            <div class="row">
+                <div class="col-12 text-center text-white-50 small">
+                    <p class="mb-0">&copy; 2026 Carlos Santos. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts do sistema -->
+    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
+    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
+    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+    <script src="assets/js/steller.js"></script>
+
+    <!-- INTERCEPTADOR INTELIGENTE DE ROLAGEM -->
+    <script>
+        $(document).ready(function() {
+            // Captura o parâmetro (?scroll=...) enviado pela galeria
+            var urlParams = new URLSearchParams(window.location.search);
+            var scrollToSection = urlParams.get('scroll');
+
+            if (scrollToSection) {
+                if (scrollToSection === 'home') {
+                    // Se pediu a home, joga o scroll pro topo absoluto suavemente
+                    $('html, body').animate({ scrollTop: 0 }, 800);
+                } else {
+                    // Procura o ID dentro da página principal (ex: #portfolio ou #contact)
+                    var target = $('#' + scrollToSection);
+                    if (target.length) {
+                        // Dá uma pausa de 300ms para o navegador processar a troca de página antes de mover a tela
+                        setTimeout(function() {
+                            $('html, body').animate({
+                                scrollTop: target.offset().top - 70 // Compensação de altura do menu fixo
+                            }, 1000);
+                        }, 300);
+                    }
+                }
+            }
+        });
+    </script>
+
+</body>
+</html>
